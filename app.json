@@ -1,0 +1,47 @@
+
+{
+  "expo": {
+    "name": "Literaire Route Gent",
+    "slug": "literaire-route-gent",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#1a1a2e"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "be.hogent.literaireroute",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "De app gebruikt je locatie om je positie op de kaart te tonen en de dichtstbijzijnde literaire punten te berekenen.",
+        "NSCameraUsageDescription": "De app gebruikt de camera zodat je een foto kan nemen bij een bezocht literair punt."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#1a1a2e"
+      },
+      "package": "be.hogent.literaireroute",
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "CAMERA"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "De app gebruikt je locatie om je positie op de kaart te tonen."
+        }
+      ],
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "De app gebruikt de camera om een foto te nemen bij een bezocht punt."
+        }
+      ]
+    ]
+  }
+}
